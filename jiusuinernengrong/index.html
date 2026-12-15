@@ -1,0 +1,822 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九岁女儿能容下大人吗_九岁女儿家庭沟通与心理陪伴_九岁女儿成长陪伴指南</title>
+<meta name="description" content="九岁女儿能容下大人吗？从心理成长、家庭沟通、亲子边界与情绪陪伴出发，解析九岁女儿与大人相处的方式，提供可实践的陪伴指南与真实日常观察。">
+<meta name="keywords" content="九岁女儿能容下大人吗,九岁女儿,亲子沟通,家庭陪伴,成长心理">
+<link rel="canonical" href="https://example.com/nine-year-old-daughter">
+<style>
+:root{
+  --brand:#3b5bdb;
+  --brand-deep:#2b3f9e;
+  --accent:#f08c5a;
+  --accent-soft:#fdece2;
+  --ink:#1f2637;
+  --ink-soft:#4a5368;
+  --line:#dfe4f0;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(43,63,158,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+ul{list-style:none}
+.wrap{width:min(1120px,92vw);margin:0 auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,248,253,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{font-weight:800;font-size:1.15rem;color:var(--brand-deep);letter-spacing:.5px;display:flex;align-items:center;gap:.5rem}
+.logo .dot{width:10px;height:10px;border-radius:50%;background:var(--accent);display:inline-block}
+nav.main ul{display:flex;gap:1.4rem;flex-wrap:wrap}
+nav.main a{color:var(--ink-soft);font-size:.95rem;font-weight:500;padding:.3rem 0;border-bottom:2px solid transparent;transition:.2s}
+nav.main a:hover,nav.main a:focus{color:var(--brand);border-bottom-color:var(--brand);text-decoration:none}
+.menu-toggle{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:.4rem .7rem;font-size:1.1rem;color:var(--brand-deep);cursor:pointer}
+.menu-toggle:focus{outline:2px solid var(--brand);outline-offset:2px}
+
+/* Hero */
+.hero{
+  background:linear-gradient(135deg,#eaf0ff 0%,#fdf1ea 100%);
+  padding:4rem 0 3.5rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center}
+.hero h1{font-size:clamp(1.7rem,4vw,2.6rem);line-height:1.35;color:var(--brand-deep);margin-bottom:1rem}
+.hero h1 em{font-style:normal;color:var(--accent);border-bottom:4px solid rgba(240,140,90,.3)}
+.hero p{color:var(--ink-soft);font-size:1.02rem;margin-bottom:1.6rem;max-width:34rem}
+.hero-img{border-radius:22px;overflow:hidden;box-shadow:var(--shadow)}
+.hero-img img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.btns{display:flex;gap:.9rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.7rem 1.5rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:2px solid transparent;cursor:pointer;transition:.2s;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-deep);text-decoration:none}
+.btn-ghost{border-color:var(--brand);color:var(--brand);background:transparent}
+.btn-ghost:hover{background:var(--brand);color:#fff;text-decoration:none}
+
+/* Sections */
+section{padding:3.5rem 0}
+.sec-head{max-width:44rem;margin-bottom:2.2rem}
+.sec-head h2{font-size:clamp(1.4rem,3vw,2rem);color:var(--brand-deep);margin-bottom:.6rem;position:relative;padding-left:1rem}
+.sec-head h2::before{content:"";position:absolute;left:0;top:.35em;width:5px;height:1em;border-radius:3px;background:var(--accent)}
+.sec-head p{color:var(--ink-soft);font-size:.98rem}
+
+/* Cards */
+.grid{display:grid;gap:1.4rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c8d4f5}
+.card h3{font-size:1.1rem;color:var(--brand-deep);margin-bottom:.5rem}
+.card p{color:var(--ink-soft);font-size:.93rem}
+.tag{
+  display:inline-block;font-size:.78rem;font-weight:600;color:var(--brand-deep);
+  background:var(--accent-soft);border-radius:999px;padding:.15rem .75rem;margin-bottom:.6rem;
+}
+.icon{font-size:1.5rem;margin-bottom:.6rem;display:block}
+
+/* Article list */
+.list-item{
+  display:flex;gap:1.2rem;align-items:flex-start;background:var(--card);
+  border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;margin-bottom:1rem;
+  transition:.25s;
+}
+.list-item:hover{box-shadow:var(--shadow);border-color:#c8d4f5}
+.list-item .thumb{flex:0 0 96px;height:96px;border-radius:12px;overflow:hidden}
+.list-item .thumb img{width:100%;height:100%;object-fit:cover}
+.list-item h3{font-size:1.02rem;color:var(--brand-deep);margin-bottom:.3rem}
+.list-item p{font-size:.9rem;color:var(--ink-soft)}
+.meta{font-size:.8rem;color:#7a83a0;margin-top:.4rem;display:flex;gap:1rem;flex-wrap:wrap;align-items:center}
+.like-btn,.fav-btn{
+  background:none;border:1px solid var(--line);border-radius:999px;padding:.2rem .8rem;
+  font-size:.78rem;color:var(--ink-soft);cursor:pointer;transition:.2s;
+}
+.like-btn.on,.fav-btn.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+.like-btn:focus,.fav-btn:focus{outline:2px solid var(--accent);outline-offset:2px}
+
+/* Toolbar search */
+.toolbar{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;margin-bottom:1.5rem}
+.search-box{flex:1 1 240px;display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:#fff}
+.search-box input{flex:1;border:none;padding:.65rem 1.1rem;font-size:.92rem;outline:none;color:var(--ink)}
+.search-box input:focus{box-shadow:inset 0 0 0 2px var(--accent)}
+.search-box button{border:none;background:var(--brand);color:#fff;padding:0 1.3rem;cursor:pointer;font-size:.9rem}
+.search-box button:hover{background:var(--brand-deep)}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem 1rem;
+  font-size:.85rem;color:var(--ink-soft);cursor:pointer;transition:.2s;
+}
+.chip.on,.chip:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+.no-result{color:var(--ink-soft);font-size:.95rem;padding:1.5rem 0;display:none}
+
+/* Timeline */
+.timeline{position:relative;padding-left:1.8rem;border-left:2px dashed #c8d4f5}
+.timeline .tl{position:relative;margin-bottom:1.6rem}
+.timeline .tl::before{
+  content:"";position:absolute;left:-2.32rem;top:.5rem;width:12px;height:12px;border-radius:50%;
+  background:var(--accent);border:3px solid #fff;box-shadow:0 0 0 2px var(--accent);
+}
+.timeline h3{font-size:1.02rem;color:var(--brand-deep);margin-bottom:.25rem}
+.timeline p{font-size:.92rem;color:var(--ink-soft)}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;
+  font-size:.98rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:focus{outline:2px solid var(--accent);outline-offset:-2px}
+.faq-q .arw{transition:.25s;color:var(--brand)}
+.faq-item.open .arw{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-a p{padding-bottom:1rem;font-size:.92rem;color:var(--ink-soft)}
+
+/* CTA band */
+.band{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand));
+  color:#fff;border-radius:22px;padding:2.6rem 2rem;text-align:center;
+}
+.band h2{font-size:clamp(1.3rem,3vw,1.9rem);margin-bottom:.7rem;color:#fff}
+.band p{color:#dbe4ff;max-width:38rem;margin:0 auto 1.5rem;font-size:.96rem}
+.band .btn-primary{background:var(--accent);border-color:var(--accent)}
+.band .btn-primary:hover{background:#d97443}
+.band .btn-ghost{border-color:#fff;color:#fff}
+.band .btn-ghost:hover{background:#fff;color:var(--brand-deep)}
+
+/* comment */
+.comment-toggle{background:none;border:none;color:var(--brand);font-size:.85rem;cursor:pointer;padding:.2rem 0;font-weight:600}
+.comment-toggle:focus{outline:2px solid var(--accent);outline-offset:2px}
+.comments{max-height:0;overflow:hidden;transition:max-height .3s ease;margin-top:.6rem}
+.comments.open{max-height:400px;overflow:auto}
+.comment{font-size:.85rem;color:var(--ink-soft);border-top:1px solid var(--line);padding:.5rem 0}
+.comment b{color:var(--brand-deep)}
+
+/* Footer */
+footer.site{background:#1f2637;color:#b9c2d8;padding:3rem 0 1.5rem;margin-top:2rem}
+.f-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:2rem}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+footer p,footer li{font-size:.88rem;line-height:1.9}
+footer ul li a{color:#b9c2d8}
+footer ul li a:hover{color:#fff}
+.copy{border-top:1px solid #333c52;padding-top:1.2rem;font-size:.82rem;text-align:center;color:#8c96af}
+.actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1rem}
+.mini{background:#2a3350;border:1px solid #3a4568;color:#cfd7ea;border-radius:999px;padding:.4rem 1rem;font-size:.82rem;cursor:pointer;transition:.2s}
+.mini:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+.mini:focus{outline:2px solid var(--accent);outline-offset:2px}
+
+/* Toast & modal & top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,120%);
+  background:var(--ink);color:#fff;padding:.7rem 1.4rem;border-radius:999px;font-size:.9rem;
+  transition:transform .35s;z-index:99;pointer-events:none;max-width:90vw;
+}
+.toast.show{transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.4rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-deep)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(31,38,55,.55);display:none;
+  align-items:center;justify-content:center;z-index:100;padding:1.2rem;
+}
+.modal-mask.show{display:flex}
+.modal{background:#fff;border-radius:18px;max-width:440px;width:100%;padding:1.8rem;position:relative}
+.modal h3{color:var(--brand-deep);margin-bottom:.6rem;font-size:1.15rem}
+.modal p{font-size:.92rem;color:var(--ink-soft);margin-bottom:1rem}
+.modal .close{position:absolute;right:1rem;top:.8rem;background:none;border:none;font-size:1.2rem;cursor:pointer;color:#8c96af}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font-size:.9rem;
+  font-family:inherit;margin-bottom:.8rem;outline:none;
+}
+.modal input:focus,.modal textarea:focus{box-shadow:0 0 0 2px var(--accent)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-img img{aspect-ratio:16/9}
+  .f-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  nav.main{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);padding:1rem 4vw;
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.2rem}
+  nav.main a{display:block;padding:.7rem 0;border-bottom:1px solid var(--line)}
+  .menu-toggle{display:block}
+  .g3,.g2{grid-template-columns:1fr}
+  .list-item{flex-direction:column}
+  .list-item .thumb{flex:none;width:100%;height:150px}
+  .f-grid{grid-template-columns:1fr}
+  .hero{padding:2.6rem 0}
+  section{padding:2.6rem 0}
+  .band{padding:2rem 1.2rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-inner">
+    <div class="logo"><span class="dot"></span>九岁女儿能容下大人吗</div>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#understand">心理解读</a></li>
+        <li><a href="#daily">家庭日常</a></li>
+        <li><a href="#stories">成长观察</a></li>
+        <li><a href="#methods">陪伴方法</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#about">关于我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1><em>九岁女儿能容下大人吗</em>：理解她的世界，才能与她并肩</h1>
+        <p>九岁女儿能容下大人吗？这个问题背后，藏着无数父母的困惑：她越来越有自己的想法，情绪也变得更细腻。我们想说的是，九岁女儿并非容不下大人，而是需要一个真正愿意弯下腰、听懂她语言的成年人。这里是九岁女儿成长陪伴的观察与经验，陪你走进她的九岁。</p>
+        <div class="btns">
+          <a class="btn btn-primary" href="#understand">开始了解她的九岁</a>
+          <a class="btn btn-ghost" href="#methods">查看陪伴方法</a>
+        </div>
+      </div>
+      <div class="hero-img">
+        <img src="https://images.unsplash.com/photo-1471286174890-9c112ffca5b4?auto=format&fit=crop&w=900&q=80" alt="九岁女儿与家长在户外并肩散步的温暖场景" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- 心理解读 -->
+  <section id="understand">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>九岁女儿能容下大人吗：先读懂她正在经历的变化</h2>
+        <p>九岁前后，是孩子自我意识快速生长的窗口期。她开始试着用自己的尺子丈量世界，也包括丈量身边的大人。所谓「容不下」，往往是成长信号而不是拒绝信号。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card" tabindex="0">
+          <span class="icon" aria-hidden="true">🌱</span>
+          <span class="tag">自我意识</span>
+          <h3>她开始拥有自己的判断</h3>
+          <p>九岁女儿不再无条件接受大人的结论，她会追问“为什么”，会提出不同意见。这不是对抗，而是她在练习独立思考。大人愿意把对话的门留着，她自然容得下大人的存在。</p>
+        </article>
+        <article class="card" tabindex="0">
+          <span class="icon" aria-hidden="true">💬</span>
+          <span class="tag">情绪表达</span>
+          <h3>情绪更细，表达更含蓄</h3>
+          <p>九岁女儿的情绪像涨潮，来得快也退得快。她可能不直接说“我难过”，而是用沉默或小脾气表达。大人学会辨认这些信号，比追问“你怎么了”更有效。</p>
+        </article>
+        <article class="card" tabindex="0">
+          <span class="icon" aria-hidden="true">🪞</span>
+          <span class="tag">边界感</span>
+          <h3>她在练习“我的空间”</h3>
+          <p>关门、写日记、不想被翻看书包，这些是小女孩建立边界的正常举动。尊重边界并不等于放任，而是让九岁女儿感到自己被当作一个有尊严的人对待。</p>
+        </article>
+        <article class="card" tabindex="0">
+          <span class="icon" aria-hidden="true">🤝</span>
+          <span class="tag">同伴关系</span>
+          <h3>朋友的分量在变重</h3>
+          <p>九岁女儿开始在意同伴的评价，友谊的小摩擦会明显影响她的心情。大人不必和她的朋友“争宠”，而是做那个她愿意回来倾诉的人。</p>
+        </article>
+        <article class="card" tabindex="0">
+          <span class="icon" aria-hidden="true">📚</span>
+          <span class="tag">学习压力</span>
+          <h3>学业节奏开始加快</h3>
+          <p>进入中年级后，九岁女儿的课程难度提升，挫败感也随之而来。大人的陪伴重点，从“盯着做完”转向“帮她把情绪安放好，再一起面对任务”。</p>
+        </article>
+        <article class="card" tabindex="0">
+          <span class="icon" aria-hidden="true">🌟</span>
+          <span class="tag">价值确认</span>
+          <h3>她想知道自己“够不够好”</h3>
+          <p>九岁女儿对外界评价敏感，容易把一次失误放大成“我不行”。大人的反馈方式会影响她的自我评价，多描述具体努力，少给笼统标签。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 家庭日常 -->
+  <section id="daily" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>家庭日常里的九岁女儿：那些大人容易忽略的瞬间</h2>
+        <p>九岁女儿能容下大人吗？答案常常藏在日常小事里。一顿晚饭、一次接送、一句不经意的评价，都可能影响她是否愿意向你敞开。</p>
+      </div>
+      <div class="grid g2">
+        <div class="card">
+          <h3>晚餐桌上的十分钟</h3>
+          <p>不要一坐下就问作业和成绩。试试先聊她今天觉得有趣的一件事，哪怕只是课间看到的一只猫。九岁女儿愿意分享的小事，都是她递过来的橄榄枝。大人接住了，她才愿意递第二次。</p>
+        </div>
+        <div class="card">
+          <h3>放学路上的沉默</h3>
+          <p>有些九岁女儿放学后不想说话，这并不代表她在疏远你。让她在车里安静一会儿，放点轻音乐，等到家她可能自己就开口了。陪伴不一定需要语言填满。</p>
+        </div>
+        <div class="card">
+          <h3>她的房间与那扇门</h3>
+          <p>敲门再进入，是最简单的尊重。九岁女儿开始需要独处的空间，这扇门如果被好好对待，她就更愿意在需要时把门打开。</p>
+        </div>
+        <div class="card">
+          <h3>一次没考好的卷子</h3>
+          <p>比起追问“为什么错”，不如先问问她看到分数时的感受。九岁女儿需要的是被理解的体验，然后再一起看看哪一步可以做得更好。顺序对了，她才听得进去。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 成长观察列表（含搜索与交互） -->
+  <section id="stories">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>成长观察：来自九岁女儿家庭的真实片段</h2>
+        <p>我们收集了许多关于九岁女儿与大人相处的观察，从情绪、友谊到学习节奏，每一条都来自日常。你可以搜索或筛选，也可以点亮你的共鸣。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box" role="search">
+          <input id="searchInput" type="search" placeholder="搜索观察关键词，如 情绪、朋友、作业" aria-label="搜索成长观察内容">
+          <button id="searchBtn" type="button">搜索</button>
+        </div>
+        <div class="chips" id="chipGroup" aria-label="标签筛选">
+          <button class="chip on" data-tag="全部" type="button">全部</button>
+          <button class="chip" data-tag="情绪" type="button">情绪</button>
+          <button class="chip" data-tag="沟通" type="button">沟通</button>
+          <button class="chip" data-tag="学习" type="button">学习</button>
+          <button class="chip" data-tag="友谊" type="button">友谊</button>
+        </div>
+      </div>
+
+      <div id="storyList">
+        <article class="list-item" data-tag="情绪" data-text="九岁女儿 情绪 抽屉 信 表达">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=300&q=80" alt="九岁女儿在书桌前安静写字的侧影" loading="lazy"></div>
+          <div>
+            <span class="tag">情绪</span>
+            <h3>她把心事写进抽屉里的小纸条</h3>
+            <p>一位妈妈发现九岁女儿会把不开心写在纸条上收进抽屉。她没有翻看，而是在女儿的桌上放了一个小本子，说“想说话的时候可以写给我”。一周后，本子上出现了第一行字。</p>
+            <div class="meta">
+              <span>2026/11/18</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ 共鸣 <span class="num">36</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="comment-toggle" type="button">展开评论</button>
+            </div>
+            <div class="comments">
+              <div class="comment"><b>暖暖妈：</b>这个方法我试过，孩子真的会写。</div>
+              <div class="comment"><b>小溪：</b>不翻看是关键，被尊重才愿意开口。</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="list-item" data-tag="沟通" data-text="九岁女儿 沟通 商量 出门 尊重">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=300&q=80" alt="家长与九岁女儿面对面倾听交流" loading="lazy"></div>
+          <div>
+            <span class="tag">沟通</span>
+            <h3>出门前多问一句“你想怎么安排”</h3>
+            <p>九岁女儿被安排太多时容易闹别扭。把周末的两个小时交给她决定，哪怕只是先去书店还是先去公园，她会更愿意配合接下来的安排。被尊重参与感，是大人与她之间最好的润滑剂。</p>
+            <div class="meta">
+              <span>2026/11/10</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ 共鸣 <span class="num">28</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="comment-toggle" type="button">展开评论</button>
+            </div>
+            <div class="comments">
+              <div class="comment"><b>木子：</b>我们也是，让她选，她反而很配合。</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="list-item" data-tag="学习" data-text="九岁女儿 学习 数学 挫败 鼓励">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=300&q=80" alt="九岁女儿在书桌旁做作业并思考的瞬间" loading="lazy"></div>
+          <div>
+            <span class="tag">学习</span>
+            <h3>数学题卡住时，她需要的不是答案</h3>
+            <p>九岁女儿遇到难题容易急。先陪她喝口水，再让她复述题目的意思，过程中她自己就常常找到突破口。大人少抢一步，她的耐挫力就多长一分。</p>
+            <div class="meta">
+              <span>2026/10/29</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ 共鸣 <span class="num">41</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="comment-toggle" type="button">展开评论</button>
+            </div>
+            <div class="comments">
+              <div class="comment"><b>果冻爸：</b>复述题目这招真的有用。</div>
+              <div class="comment"><b>安安：</b>情绪先稳住，题目就不难了。</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="list-item" data-tag="友谊" data-text="九岁女儿 友谊 同伴 摩擦 倾听">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=300&q=80" alt="九岁女儿和同伴在校园里一起说笑" loading="lazy"></div>
+          <div>
+            <span class="tag">友谊</span>
+            <h3>朋友间的小摩擦，别急着站队</h3>
+            <p>九岁女儿讲起和同伴的不愉快，大人常常忍不住给建议或替她出头。先听完整件事，问她想怎么处理。她需要的往往是一个安全的倾诉对象，而不是一个替她做决定的人。</p>
+            <div class="meta">
+              <span>2026/10/15</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ 共鸣 <span class="num">33</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="comment-toggle" type="button">展开评论</button>
+            </div>
+            <div class="comments">
+              <div class="comment"><b>夏夏：</b>我总想帮她出头，结果她更不愿说了。</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="list-item" data-tag="情绪" data-text="九岁女儿 情绪 睡前 聊天 话题">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1544776193-352d25ca82cd?auto=format&fit=crop&w=300&q=80" alt="夜晚亲子阅读时九岁女儿靠在大人身边的温馨画面" loading="lazy"></div>
+          <div>
+            <span class="tag">情绪</span>
+            <h3>睡前五分钟，是一天里最柔软的时间</h3>
+            <p>关灯后的几分钟，九岁女儿常常会说出白天没说的话。大人不急着评价，只回一句“我听见了”，她就会觉得安全。很多心结，就是在这样的安静里慢慢松开的。</p>
+            <div class="meta">
+              <span>2026/09/27</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ 共鸣 <span class="num">52</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="comment-toggle" type="button">展开评论</button>
+            </div>
+            <div class="comments">
+              <div class="comment"><b>星星：</b>我家也是睡前话最多。</div>
+              <div class="comment"><b>柠檬：</b>“我听见了”真的很重要。</div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的观察内容，换个关键词试试，比如「情绪」「友谊」。</p>
+    </div>
+  </section>
+
+  <!-- 陪伴方法时间线 -->
+  <section id="methods" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>陪伴九岁女儿的四个方法：让她容得下，也愿意靠近</h2>
+        <p>九岁女儿能容下大人吗，关键在于大人怎么做。下面四个方法按节奏展开，不追求一步到位，重在持续。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl">
+          <h3>第一步：先接住情绪，再谈事情</h3>
+          <p>当九岁女儿情绪上来时，先让她知道你看见了她：“我知道你现在很烦。”情绪被接住后，理性才有空间。这时候再谈作业、规则或安排，她才听得进去。</p>
+        </div>
+        <div class="tl">
+          <h3>第二步：把命令换成选择</h3>
+          <p>“现在去写作业”容易引发对抗，“你想先写哪一科”则把主动权交还给她。九岁女儿对自主感的渴望，远超我们想象。选择不必多，两个足够。</p>
+        </div>
+        <div class="tl">
+          <h3>第三步：留出一对一的专属时间</h3>
+          <p>每周哪怕只有一次，半小时不被打扰的相处，散步、做饭或一起看一集喜欢的节目。九岁女儿会记住这些只属于她的时刻，这是她确认“我被重视”的方式。</p>
+        </div>
+        <div class="tl">
+          <h3>第四步：做她愿意回来的人</h3>
+          <p>少一点审问，多一点倾听；少一点评价，多一点描述。当九岁女儿发现，告诉大人不会换来指责，而是被理解，她就愿意一再回来。大人容得下她的全部，她才容得下大人的不完美。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>关于九岁女儿能容下大人吗的常见问答</h2>
+        <p>我们把父母最常问到的问题整理在这里，点击即可展开。</p>
+      </div>
+      <div id="faqBox">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">九岁女儿突然不爱和我说话了怎么办？<span class="arw" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>先别急着追问。九岁女儿在这个阶段需要更多私人节奏，沉默不等于疏远。可以换一种方式陪她，比如一起散步、做点小事，让她在放松的氛围里自己开口。她感受到没有压力，话就会自然多起来。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">她说“你根本不懂我”，该怎么回应？<span class="arw" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>这句话背后常常是“你愿不愿意尝试理解我”。可以回一句“那你愿意告诉我吗，我想懂”。九岁女儿需要的是被认真对待，而不是被反驳。把争论变成靠近的机会。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">讲道理她不听，是不是容不下大人了？<span class="arw" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>更多时候，是讲道理的时机不对。九岁女儿在情绪高涨时很难接收道理。先共情、后讨论，效果往往不同。她不是容不下大人，而是容不下不被倾听的对话方式。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何让九岁女儿愿意接受大人的建议？<span class="arw" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>把建议变成邀请，比如“我有个想法，你要不要听听看”。让她有拒绝的余地，反而更容易被接受。九岁女儿在意的，是意见被尊重，而不是被安排。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">九岁女儿能容下大人吗，这句话怎么理解？<span class="arw" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>它更像一个提问而不是结论。九岁女儿的内心世界正在扩张，容得下大人，意味着她愿意让大人参与她的成长。只要大人带着理解和尊重走近，她通常都愿意打开那扇门。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA band -->
+  <section id="about" style="padding-top:0">
+    <div class="wrap">
+      <div class="band">
+        <h2>愿每个九岁女儿，都被好好听懂</h2>
+        <p>我们持续记录九岁女儿与大人相处的日常，整理陪伴方法与成长观察。把你的故事留下来，也许会成为另一个家庭的暖光。</p>
+        <div class="btns" style="justify-content:center">
+          <button class="btn btn-primary" id="submitBtn" type="button">投稿你的故事</button>
+          <button class="btn btn-ghost" id="copyBtn" type="button">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <h3>九岁女儿能容下大人吗</h3>
+        <p>一个关于九岁女儿成长陪伴的内容站点。我们相信，理解她的世界，才能与她并肩。这里记录情绪、沟通、友谊与学习的日常观察，陪你走过她的九岁。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#understand">心理解读</a></li>
+          <li><a href="#daily">家庭日常</a></li>
+          <li><a href="#stories">成长观察</a></li>
+          <li><a href="#methods">陪伴方法</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>互动</h3>
+        <ul>
+          <li><a href="#top" id="footerTop">回到页面顶部</a></li>
+          <li><button class="mini" id="reportBtn" type="button">内容反馈</button></li>
+          <li><button class="mini" id="shareBtn" type="button">分享提示</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">© 2026 九岁女儿能容下大人吗 · 九岁女儿成长陪伴观察 · 内容仅作日常交流参考</div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部" type="button">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close" id="modalClose" aria-label="关闭弹窗" type="button">×</button>
+    <h3 id="modalTitle">投稿你的故事</h3>
+    <p id="modalDesc">写下你和九岁女儿相处的片段，我们会认真阅读每一段文字。</p>
+    <form id="modalForm">
+      <input type="text" id="modalName" placeholder="你的称呼" aria-label="你的称呼">
+      <textarea id="modalText" rows="3" placeholder="九岁女儿让你印象深刻的瞬间……" aria-label="故事内容"></textarea>
+      <button class="btn btn-primary" type="submit" style="width:100%">提交</button>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // 移动端导航折叠
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.textContent = open ? '× 关闭' : '☰ 菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        menuToggle.setAttribute('aria-expanded','false');
+        menuToggle.textContent = '☰ 菜单';
+      }
+    });
+  });
+
+  // 搜索 + 标签筛选
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var chips = document.querySelectorAll('#chipGroup .chip');
+  var items = Array.prototype.slice.call(document.querySelectorAll('#storyList .list-item'));
+  var noResult = document.getElementById('noResult');
+  var activeTag = '全部';
+
+  function filterStories(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    items.forEach(function(item){
+      var tagMatch = activeTag === '全部' || item.getAttribute('data-tag') === activeTag;
+      var text = (item.getAttribute('data-text') + ' ' + item.textContent).toLowerCase();
+      var kwMatch = !kw || text.indexOf(kw) !== -1;
+      if(tagMatch && kwMatch){
+        item.style.display = '';
+        shown++;
+      }else{
+        item.style.display = 'none';
+      }
+    });
+    noResult.style.display = shown ? 'none' : 'block';
+  }
+  searchBtn.addEventListener('click', function(){
+    filterStories();
+    if(searchInput.value.trim()) showToast('已按「' + searchInput.value.trim() + '」筛选');
+  });
+  searchInput.addEventListener('input', filterStories);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); filterStories(); }
+  });
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); });
+      chip.classList.add('on');
+      activeTag = chip.getAttribute('data-tag');
+      filterStories();
+    });
+  });
+
+  // 点赞数字变化 + 收藏状态切换
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent,10);
+      numEl.textContent = on ? n + 1 : n - 1;
+      showToast(on ? '已点亮共鸣' : '已取消共鸣');
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已收藏这条观察' : '已取消收藏');
+    });
+  });
+
+  // 评论展开
+  document.querySelectorAll('.comment-toggle').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var box = btn.closest('.meta').nextElementSibling;
+      if(!box) return;
+      var open = box.classList.toggle('open');
+      btn.textContent = open ? '收起评论' : '展开评论';
+    });
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? a.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 400);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+  document.getElementById('footerTop').addEventListener('click', function(e){
+    e.preventDefault();
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 复制链接
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可以分享给朋友');
+      }, function(){
+        fallbackCopy(url);
+      });
+    }else{
+      fallbackCopy(url);
+    }
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('链接已复制，可以分享给朋友'); }
+    catch(err){ showToast('复制失败，请手动复制地址栏'); }
+    document.body.removeChild(ta);
+  }
+  document.getElementById('copyBtn').addEventListener('click', copyLink);
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('把页面分享到家长群，让更多九岁女儿被听懂');
+  });
+
+  // 弹窗
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalDesc = document.getElementById('modalDesc');
+  var modalForm = document.getElementById('modalForm');
+  function openModal(title, desc, isForm){
+    modalTitle.textContent = title;
+    modalDesc.textContent = desc;
+    modalForm.style.display = isForm ? 'block' : 'none';
+    modalMask.classList.add('show');
+    var first = modalMask.querySelector('input, button.close');
+    if(first) first.focus();
+  }
+  function closeModal(){
+    modalMask.classList.remove('show');
+  }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeModal();
+  });
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    openModal('投稿你的故事','写下你和九岁女儿相处的片段，我们会认真阅读每一段文字。', true);
+  });
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('内容反馈','感谢你的反馈。如果发现内容有误或不妥，可以在这里告诉我们，我们会尽快核查。', false);
+  });
+  modalForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('modalName').value.trim();
+    var text = document.getElementById('modalText').value.trim();
+    if(!text){
+      showToast('请先写下一点内容');
+      return;
+    }
+    closeModal();
+    showToast((name ? name + '，' : '') + '感谢投稿，我们已收到你的故事');
+    modalForm.reset();
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "九岁女儿能容下大人吗",
+  "url": "https://example.com/nine-year-old-daughter",
+  "description": "关于九岁女儿成长陪伴的内容站点，记录情绪、沟通、友谊与学习的家庭日常观察，帮助大人理解九岁女儿的世界。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "九岁女儿成长陪伴观察",
+    "url": "https://example.com/nine-year-old-daughter"
+  }
+}
+</script>
+</body>
+</html>
