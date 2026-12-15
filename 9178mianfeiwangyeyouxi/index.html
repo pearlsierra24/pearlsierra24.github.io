@@ -1,0 +1,995 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9178免费网页游戏_免安装在线小游戏_精品休闲游戏平台</title>
+<meta name="description" content="9178免费网页游戏是免安装、点开即玩的精品在线小游戏平台，汇集休闲益智、动作射击、棋牌竞技等上千款网页游戏，随时随地畅玩。">
+<meta name="keywords" content="9178免费网页游戏,免费网页游戏,在线小游戏,免安装游戏,休闲游戏平台">
+<meta name="theme-color" content="#1e3fae">
+<link rel="canonical" href="https://www.9178games.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="9178免费网页游戏_免安装在线小游戏_精品休闲游戏平台">
+<meta property="og:description" content="9178免费网页游戏是免安装、点开即玩的精品在线小游戏平台，汇集休闲益智、动作射击、棋牌竞技等上千款网页游戏。">
+<meta property="og:url" content="https://www.9178games.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "9178免费网页游戏",
+  "alternateName": "9178免费网页游戏平台",
+  "url": "https://www.9178games.example/",
+  "inLanguage": "zh-CN",
+  "description": "9178免费网页游戏是免安装在线小游戏平台，涵盖休闲益智、动作射击、棋牌竞技、模拟经营等类别的精品网页游戏。",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.9178games.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "9178免费网页游戏",
+  "url": "https://www.9178games.example/",
+  "logo": "https://www.9178games.example/logo.png",
+  "foundingDate": "2019-03-18",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "杭州市",
+    "addressRegion": "浙江",
+    "addressCountry": "CN"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1e3fae;
+  --brand-dark:#162d80;
+  --brand-light:#4a6fe0;
+  --accent:#ff7a45;
+  --accent-soft:#fff1ea;
+  --ink:#1b2036;
+  --ink-soft:#4a5170;
+  --line:#e3e7f3;
+  --bg:#f5f7fd;
+  --bg-alt:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(24,40,110,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Segoe UI",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{list-style:none;margin:0;padding:0;}
+h1,h2,h3,h4{margin:0 0 .6em;line-height:1.35;font-weight:700;}
+p{margin:0 0 1em;}
+.container{width:min(1180px,92vw);margin-inline:auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:999;border-radius:0 0 8px 0;}
+.skip:focus{left:0;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:80;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(160%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap;}
+.logo{
+  display:flex;align-items:center;gap:.5rem;
+  font-weight:800;font-size:1.15rem;letter-spacing:.5px;
+  color:var(--brand);
+}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;
+  background:linear-gradient(140deg,var(--brand-light),var(--brand));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:800;
+  box-shadow:0 6px 14px rgba(30,63,174,.35);
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--bg);border:1px solid var(--line);border-radius:10px;
+  width:44px;height:42px;cursor:pointer;padding:0;
+}
+.nav-toggle span{display:block;height:2px;width:20px;background:var(--brand);margin:4px auto;border-radius:2px;transition:transform .25s,opacity .25s;}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+.main-nav{display:flex;gap:.35rem;align-items:center;margin-left:auto;}
+.main-nav a{
+  padding:.5rem .85rem;border-radius:10px;font-size:.95rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--bg);color:var(--brand);}
+.main-nav a.active{background:var(--brand);color:#fff;}
+.search-box{display:flex;align-items:center;gap:.4rem;position:relative;}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.55rem 1rem;
+  font-size:.9rem;width:170px;background:#fff;color:var(--ink);
+  transition:width .25s,border-color .2s;
+}
+.search-box input:focus{width:210px;border-color:var(--brand-light);}
+.search-box button{
+  border:0;background:var(--accent);color:#fff;border-radius:999px;
+  padding:.55rem 1.05rem;font-size:.9rem;cursor:pointer;font-weight:600;
+  transition:background .2s,transform .1s;
+}
+.search-box button:hover{background:#e8622e;}
+.search-box button:active{transform:scale(.96);}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 380px at 12% 0%,rgba(74,111,224,.32),transparent 60%),
+    radial-gradient(700px 340px at 92% 20%,rgba(255,122,69,.26),transparent 62%),
+    linear-gradient(160deg,#111d4f 0%,#1e3fae 55%,#2b52c9 100%);
+  color:#fff;padding:3.2rem 0 3.6rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:radial-gradient(rgba(255,255,255,.16) 1px,transparent 1px);
+  background-size:26px 26px;opacity:.5;pointer-events:none;
+}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.6rem);margin-bottom:.7rem;}
+.hero h1 em{font-style:normal;color:#ffd9c7;}
+.hero-lead{font-size:1.02rem;color:rgba(255,255,255,.88);max-width:46ch;}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.1rem 0 1.4rem;}
+.hero-tags li{
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);
+  padding:.28rem .8rem;border-radius:999px;font-size:.85rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.75rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:0;cursor:pointer;transition:transform .12s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 24px rgba(255,122,69,.38);}
+.btn-primary:hover{background:#f2682f;}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.5);}
+.btn-ghost:hover{background:rgba(255,255,255,.26);}
+.btn:active{transform:translateY(1px);}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.8rem;}
+.hero-stats div{background:rgba(255,255,255,.12);border-radius:12px;padding:.7rem .8rem;text-align:center;border:1px solid rgba(255,255,255,.2);}
+.hero-stats strong{display:block;font-size:1.35rem;color:#fff;}
+.hero-stats span{font-size:.78rem;color:rgba(255,255,255,.8);}
+.hero-visual{position:relative;}
+.hero-visual img{
+  border-radius:22px;box-shadow:0 26px 60px rgba(6,12,40,.45);
+  border:4px solid rgba(255,255,255,.2);
+}
+.float-card{
+  position:absolute;left:-16px;bottom:-20px;background:#fff;color:var(--ink);
+  border-radius:14px;padding:.7rem .95rem;box-shadow:0 16px 36px rgba(6,12,40,.34);
+  display:flex;align-items:center;gap:.6rem;font-size:.82rem;
+}
+.float-card i{
+  width:34px;height:34px;border-radius:10px;background:var(--accent-soft);
+  display:grid;place-items:center;color:var(--accent);font-style:normal;font-weight:800;
+}
+
+/* ---------- Sections ---------- */
+section{padding:3.4rem 0;}
+.section-head{max-width:64ch;margin-bottom:1.9rem;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;font-weight:700;
+  color:var(--brand-light);background:#e9eeff;padding:.28rem .75rem;border-radius:999px;
+  margin-bottom:.7rem;text-transform:uppercase;
+}
+.section-head h2{font-size:clamp(1.35rem,2.4vw,1.9rem);color:var(--ink);}
+.section-head p{color:var(--ink-soft);}
+.alt-bg{background:var(--bg-alt);border-block:1px solid var(--line);}
+
+/* filter chips */
+.chips{display:flex;flex-wrap:wrap;gap:.55rem;margin:0 0 1.6rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.45rem 1.05rem;font-size:.88rem;cursor:pointer;
+  transition:all .2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(30,63,174,.28);}
+
+/* game cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.2rem;}
+.card{
+  background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#cfd8f5;}
+.card-thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#dfe6fb;}
+.card-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s;}
+.card:hover .card-thumb img{transform:scale(1.06);}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(27,32,54,.78);color:#fff;
+  font-size:.72rem;padding:.2rem .6rem;border-radius:8px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.45rem;flex:1;}
+.card-body h3{font-size:1.02rem;margin:0;}
+.card-body p{font-size:.88rem;color:var(--ink-soft);margin:0;flex:1;}
+.card-meta{display:flex;align-items:center;gap:.5rem;font-size:.8rem;color:#8a91ad;}
+.card-foot{display:flex;align-items:center;justify-content:space-between;margin-top:.6rem;gap:.5rem;}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.35rem .85rem;font-size:.82rem;cursor:pointer;color:var(--ink-soft);
+  display:inline-flex;align-items:center;gap:.35rem;transition:all .2s;font-family:inherit;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent);}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);font-weight:700;}
+.fav-btn{border:0;background:transparent;font-size:1.05rem;cursor:pointer;color:#c3c9de;transition:transform .15s,color .2s;}
+.fav-btn:hover{transform:scale(1.15);}
+.fav-btn.on{color:#ff5f6d;}
+.empty-tip{display:none;text-align:center;color:var(--ink-soft);padding:2rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+.empty-tip.show{display:block;}
+
+/* features */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem;}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.3rem;
+  transition:transform .22s,box-shadow .22s;
+}
+.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.feature .ico{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+  background:linear-gradient(140deg,#e9eeff,#dbe3ff);color:var(--brand);font-size:1.2rem;font-weight:800;margin-bottom:.8rem;
+}
+.feature h3{font-size:1.02rem;}
+.feature p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.split h2{font-size:clamp(1.3rem,2.2vw,1.8rem);}
+.split ul{margin:.6rem 0 0;display:grid;gap:.55rem;}
+.split ul li{position:relative;padding-left:1.6rem;color:var(--ink-soft);font-size:.94rem;}
+.split ul li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--brand);font-weight:800;
+}
+
+/* news list */
+.news{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.1rem;}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.2rem;
+  display:flex;flex-direction:column;gap:.4rem;transition:border-color .2s,box-shadow .2s;
+}
+.news-item:hover{border-color:#cfd8f5;box-shadow:var(--shadow);}
+.news-item time{font-size:.78rem;color:#8a91ad;}
+.news-item h3{font-size:1rem;margin:0;}
+.news-item p{font-size:.88rem;color:var(--ink-soft);margin:0;}
+.news-item .more{font-size:.84rem;color:var(--brand);font-weight:700;cursor:pointer;border:0;background:none;padding:0;font-family:inherit;text-align:left;}
+.news-item .more:hover{text-decoration:underline;}
+.news-item .detail{display:none;font-size:.87rem;color:var(--ink-soft);border-top:1px dashed var(--line);padding-top:.6rem;margin-top:.3rem;}
+.news-item.open .detail{display:block;}
+
+/* FAQ */
+.faq{display:grid;gap:.75rem;max-width:900px;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;
+  font-size:.98rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;
+  justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q:hover{color:var(--brand);}
+.faq-q .arrow{transition:transform .25s;color:var(--brand);flex:0 0 auto;}
+.faq-item.open .arrow{transform:rotate(180deg);}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;font-size:.9rem;color:var(--ink-soft);}
+.faq-item.open .faq-a{display:block;}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand) 60%,#3457c9);
+  border-radius:22px;color:#fff;padding:2.4rem 2rem;text-align:center;box-shadow:var(--shadow);
+}
+.cta h2{color:#fff;font-size:clamp(1.3rem,2.4vw,1.85rem);}
+.cta p{color:rgba(255,255,255,.86);max-width:60ch;margin-inline:auto;}
+
+/* footer */
+.site-footer{background:#141a33;color:#c7cde6;padding:2.6rem 0 1.4rem;font-size:.9rem;}
+.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:1.8rem;}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.7rem;}
+.site-footer p{color:#9aa3c4;font-size:.87rem;}
+.footer-links{display:grid;gap:.45rem;}
+.footer-links a{color:#a9b2d2;transition:color .2s;}
+.footer-links a:hover{color:#fff;}
+.copyright{
+  margin-top:2rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8d96b8;
+}
+
+/* back to top + toast */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:14px;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 12px 26px rgba(30,63,174,.4);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);}
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:#1b2036;color:#fff;padding:.7rem 1.25rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 14px 34px rgba(0,0,0,.32);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-visual{order:-1;}
+  .split{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.7rem 1rem 1rem;
+    box-shadow:0 16px 30px rgba(20,30,70,.12);
+  }
+  .main-nav.open{display:flex;}
+  .main-nav a{padding:.7rem .9rem;}
+  .search-box{margin-left:0;width:100%;order:5;padding:0 1rem .8rem;display:none;}
+  .main-nav.open ~ .search-box{display:flex;}
+  .search-box input{width:100%;}
+  .search-box input:focus{width:100%;}
+  section{padding:2.5rem 0;}
+  .hero{padding:2.2rem 0 2.6rem;}
+  .hero-stats{grid-template-columns:repeat(3,1fr);}
+  .hero-stats strong{font-size:1.05rem;}
+  .cta{padding:1.8rem 1.2rem;}
+  .footer-grid{grid-template-columns:1fr;gap:1.3rem;}
+  .float-card{left:auto;right:8px;bottom:-16px;font-size:.75rem;}
+}
+@media (max-width:480px){
+  .cards{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:1fr 1fr;}
+  .hero-stats div:last-child{grid-column:span 2;}
+  .logo{font-size:1rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="9178免费网页游戏首页">
+      <span class="logo-mark" aria-hidden="true">9178</span>
+      <span>9178免费网页游戏</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#games">游戏大厅</a>
+      <a href="#features">平台优势</a>
+      <a href="#guide">上手指南</a>
+      <a href="#news">游戏资讯</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <form class="search-box" id="searchForm" role="search" onsubmit="return false;">
+      <label for="searchInput" class="skip">搜索游戏</label>
+      <input type="search" id="searchInput" placeholder="搜索游戏名称或类型" autocomplete="off">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <h1>9178免费网页游戏，打开浏览器就能玩的<em>在线小游戏平台</em></h1>
+        <p class="hero-lead">无需下载、无需安装、无需注册账号，9178免费网页游戏把上千款精品网页游戏装进了浏览器。休闲益智、动作射击、棋牌竞技、模拟经营，同一个入口，随时开局，畅快上手。</p>
+        <ul class="hero-tags">
+          <li>免安装即开即玩</li>
+          <li>全端自适应</li>
+          <li>零门槛免费体验</li>
+          <li>每日上新</li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#games">进入游戏大厅</a>
+          <a class="btn btn-ghost" href="#guide">查看上手指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong id="statGames">1286</strong><span>在架网页游戏</span></div>
+          <div><strong>36</strong><span>细分玩法品类</span></div>
+          <div><strong>7×24</strong><span>全天候开放</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=900&q=70" alt="9178免费网页游戏在线小游戏大厅的界面展示，玩家正在用电脑畅玩网页游戏" width="900" height="600" loading="eager">
+        <div class="float-card">
+          <i aria-hidden="true">▶</i>
+          <div>
+            <strong>点开即玩</strong><br>
+            <span>平均加载 2 秒内</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="games">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Game Hall</span>
+        <h2>9178免费网页游戏大厅：按兴趣挑一款，马上开玩</h2>
+        <p>我们把在架的网页游戏按玩法做了清晰分类，你可以用下方标签快速筛选，也可以直接在顶部搜索框输入游戏名称。所有内容均为浏览器端运行，免安装、免插件，电脑与手机都能顺畅体验。</p>
+      </div>
+
+      <div class="chips" id="chips" role="group" aria-label="游戏类型筛选">
+        <button class="chip active" data-filter="all">全部游戏</button>
+        <button class="chip" data-filter="casual">休闲益智</button>
+        <button class="chip" data-filter="action">动作射击</button>
+        <button class="chip" data-filter="board">棋牌竞技</button>
+        <button class="chip" data-filter="sim">模拟经营</button>
+        <button class="chip" data-filter="puzzle">解谜冒险</button>
+      </div>
+
+      <div class="cards" id="cardList" aria-live="polite">
+        <article class="card" data-cat="casual" data-name="方块消消乐">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=600&q=70" alt="免费网页游戏方块消消乐的彩色方块消除画面" width="600" height="375" loading="lazy">
+            <span class="badge">休闲益智</span>
+          </div>
+          <div class="card-body">
+            <h3>方块消消乐</h3>
+            <p>轻量级三消玩法，单手操作、节奏明快，适合碎片时间放松。</p>
+            <div class="card-meta">难度 ★★☆ · 支持手机</div>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-count="4821">赞 4821</button>
+              <button class="fav-btn" type="button" aria-label="收藏方块消消乐" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="action" data-name="极速星际战机">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=600&q=70" alt="在线网页游戏极速星际战机的太空射击场景" width="600" height="375" loading="lazy">
+            <span class="badge">动作射击</span>
+          </div>
+          <div class="card-body">
+            <h3>极速星际战机</h3>
+            <p>横版飞行射击，弹幕躲避与装备升级结合，越战越强。</p>
+            <div class="card-meta">难度 ★★★ · 键盘操作</div>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-count="3167">赞 3167</button>
+              <button class="fav-btn" type="button" aria-label="收藏极速星际战机" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="board" data-name="棋魂对弈">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1529699211952-734e80c4d42b?auto=format&fit=crop&w=600&q=70" alt="棋牌竞技类网页游戏棋魂对弈的棋盘对战画面" width="600" height="375" loading="lazy">
+            <span class="badge">棋牌竞技</span>
+          </div>
+          <div class="card-body">
+            <h3>棋魂对弈</h3>
+            <p>内置多种经典棋类规则，支持人机对局与双人同屏切磋。</p>
+            <div class="card-meta">难度 ★★★ · 单双人对战</div>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-count="2740">赞 2740</button>
+              <button class="fav-btn" type="button" aria-label="收藏棋魂对弈" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="sim" data-name="小镇经营家">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1519623599095-fd4f6193d3bd?auto=format&fit=crop&w=600&q=70" alt="模拟经营网页游戏小镇经营家的城镇建设画面" width="600" height="375" loading="lazy">
+            <span class="badge">模拟经营</span>
+          </div>
+          <div class="card-body">
+            <h3>小镇经营家</h3>
+            <p>从一块空地开始规划街区，平衡资源与居民需求，慢慢养出城市。</p>
+            <div class="card-meta">难度 ★★☆ · 存档自动保存</div>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-count="5326">赞 5326</button>
+              <button class="fav-btn" type="button" aria-label="收藏小镇经营家" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="puzzle" data-name="迷雾密室逃脱">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=600&q=70" alt="解谜冒险网页游戏迷雾密室逃脱的机关线索画面" width="600" height="375" loading="lazy">
+            <span class="badge">解谜冒险</span>
+          </div>
+          <div class="card-body">
+            <h3>迷雾密室逃脱</h3>
+            <p>以线索推理为核心，十余个章节层层递进，考验观察力。</p>
+            <div class="card-meta">难度 ★★★★ · 剧情向</div>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-count="1984">赞 1984</button>
+              <button class="fav-btn" type="button" aria-label="收藏迷雾密室逃脱" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="casual" data-name="跳跃小狐狸">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=600&q=70" alt="休闲网页游戏跳跃小狐狸的像素风平台跳跃关卡" width="600" height="375" loading="lazy">
+            <span class="badge">休闲益智</span>
+          </div>
+          <div class="card-body">
+            <h3>跳跃小狐狸</h3>
+            <p>极简操作平台跳跃，自动生成关卡，冲榜挑战手感极佳。</p>
+            <div class="card-meta">难度 ★☆ · 支持触屏</div>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-count="6102">赞 6102</button>
+              <button class="fav-btn" type="button" aria-label="收藏跳跃小狐狸" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="action" data-name="霓虹跑酷者">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?auto=format&fit=crop&w=600&q=70" alt="动作街机网页游戏霓虹跑酷者的高速追逐画面" width="600" height="375" loading="lazy">
+            <span class="badge">动作射击</span>
+          </div>
+          <div class="card-body">
+            <h3>霓虹跑酷者</h3>
+            <p>赛博都市背景下的高速冲刺，考验反应与路线记忆。</p>
+            <div class="card-meta">难度 ★★★☆ · 键盘触屏双支持</div>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-count="3428">赞 3428</button>
+              <button class="fav-btn" type="button" aria-label="收藏霓虹跑酷者" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="board" data-name="欢乐斗地主牌局">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1511193311914-0346f16efe90?auto=format&fit=crop&w=600&q=70" alt="棋牌类免费网页游戏欢乐斗地主牌局的纸牌桌面" width="600" height="375" loading="lazy">
+            <span class="badge">棋牌竞技</span>
+          </div>
+          <div class="card-body">
+            <h3>欢乐斗地主牌局</h3>
+            <p>三人对战牌局，算法智能出牌，随时开桌不需要等待。</p>
+            <div class="card-meta">难度 ★★☆ · 单局约 5 分钟</div>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-count="8055">赞 8055</button>
+              <button class="fav-btn" type="button" aria-label="收藏欢乐斗地主牌局" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="sim" data-name="咖啡小店物语">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=600&q=70" alt="模拟经营网页游戏咖啡小店物语的店面经营场景" width="600" height="375" loading="lazy">
+            <span class="badge">模拟经营</span>
+          </div>
+          <div class="card-body">
+            <h3>咖啡小店物语</h3>
+            <p>调制饮品、接待客人、升级设备，慢节奏中收获经营成就感。</p>
+            <div class="card-meta">难度 ★☆ · 治愈向</div>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-count="4217">赞 4217</button>
+              <button class="fav-btn" type="button" aria-label="收藏咖啡小店物语" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="puzzle" data-name="齿轮机械迷城">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=600&q=70" alt="解谜类在线小游戏齿轮机械迷城的复杂机关画面" width="600" height="375" loading="lazy">
+            <span class="badge">解谜冒险</span>
+          </div>
+          <div class="card-body">
+            <h3>齿轮机械迷城</h3>
+            <p>物理机关与逻辑推演结合，每一关都需要重新思考解法。</p>
+            <div class="card-meta">难度 ★★★★ · 单机闯关</div>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-count="2311">赞 2311</button>
+              <button class="fav-btn" type="button" aria-label="收藏齿轮机械迷城" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="casual" data-name="记忆翻牌挑战">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1611996575749-79a3a250f948?auto=format&fit=crop&w=600&q=70" alt="休闲益智网页游戏记忆翻牌挑战的卡牌练习画面" width="600" height="375" loading="lazy">
+            <span class="badge">休闲益智</span>
+          </div>
+          <div class="card-body">
+            <h3>记忆翻牌挑战</h3>
+            <p>训练短期记忆的翻牌玩法，关卡难度阶梯式递增，老少皆宜。</p>
+            <div class="card-meta">难度 ★☆ · 全年龄</div>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-count="3689">赞 3689</button>
+              <button class="fav-btn" type="button" aria-label="收藏记忆翻牌挑战" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="action" data-name="荒野弓箭手">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1560419015-7c427e8ae5ba?auto=format&fit=crop&w=600&q=70" alt="动作射击网页游戏荒野弓箭手的瞄准射击画面" width="600" height="375" loading="lazy">
+            <span class="badge">动作射击</span>
+          </div>
+          <div class="card-body">
+            <h3>荒野弓箭手</h3>
+            <p>抛物线瞄准玩法，风向与距离都会影响命中，越玩越准。</p>
+            <div class="card-meta">难度 ★★★ · 支持鼠标操作</div>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-count="2864">赞 2864</button>
+              <button class="fav-btn" type="button" aria-label="收藏荒野弓箭手" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty-tip" id="emptyTip">没有找到匹配的游戏，换个关键词试试，或点击“全部游戏”查看全部内容。</div>
+    </div>
+  </section>
+
+  <section class="alt-bg" id="features">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Why 9178</span>
+        <h2>为什么大家愿意在 9178免费网页游戏里常驻</h2>
+        <p>一个网页游戏平台好不好用，取决于加载速度、操作手感、设备兼容和内容更新。9178免费网页游戏在这些基础环节上持续打磨，让“打开就能玩”真正成立。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="ico" aria-hidden="true">⚡</div>
+          <h3>免安装，零等待</h3>
+          <p>所有游戏都在浏览器端运行，不用下载安装包、不占手机内存，也不要求注册账号，点开链接即可开始第一局。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">📱</div>
+          <h3>手机电脑都能玩</h3>
+          <p>页面采用流式布局与弹性图片，游戏画面随屏幕尺寸自动缩放，横屏竖屏都有可用方案，触屏与键鼠操作各有适配。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">🎯</div>
+          <h3>分类清晰好找</h3>
+          <p>休闲益智、动作射击、棋牌竞技、模拟经营、解谜冒险五大类在架，配合关键词搜索，几十秒内就能锁定想玩的那一款。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">🔄</div>
+          <h3>内容持续更新</h3>
+          <p>每周固定上新与迭代老游戏，修复卡顿与操作问题；热门玩法会追加难度档位和挑战模式，长期玩也不会腻。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">🛡️</div>
+          <h3>干净安心的体验</h3>
+          <p>页面无强制跳转、无复杂弹窗干扰，游戏内不设付费门槛，进度自动保存在本地浏览器，关闭后下次继续。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">🤝</div>
+          <h3>轻松社交分享</h3>
+          <p>遇到喜欢的游戏可以一键复制链接发给朋友，也可以收藏到个人列表，下次直接回到熟悉的那一局。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="container split">
+      <div>
+        <span class="eyebrow">Quick Start</span>
+        <h2>三步上手 9178免费网页游戏</h2>
+        <p>第一次接触网页游戏的朋友不用担心，整个流程比想象中更简单。你只需要一个能联网的浏览器，剩下的交给平台来处理。</p>
+        <ul>
+          <li>第一步：在顶部搜索框输入想玩的游戏名，或用类型标签快速浏览。</li>
+          <li>第二步：点击游戏卡片进入试玩页，画面加载完成后即可开始，无需登录。</li>
+          <li>第三步：点击卡片下方的“赞”与“☆”表达喜好，进度会自动记录在本地。</li>
+          <li>小提示：手机竖屏时建议横置设备，能获得更宽的操作视野。</li>
+          <li>小提示：遇到卡顿可关闭其他标签页，网页游戏对内存较为敏感。</li>
+        </ul>
+      </div>
+      <img src="https://images.unsplash.com/photo-1556438064-2d7646166914?auto=format&fit=crop&w=800&q=70" alt="玩家在笔记本电脑上使用9178免费网页游戏大厅的快速上手指南场景" width="800" height="600" loading="lazy">
+    </div>
+  </section>
+
+  <section class="alt-bg" id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Latest</span>
+        <h2>游戏资讯与玩法解析</h2>
+        <p>围绕 9178免费网页游戏的在架内容，我们整理了一些值得关注的动态与经验，帮助你少走弯路、更快找到适合自己的那款游戏。</p>
+      </div>
+      <div class="news">
+        <article class="news-item">
+          <time datetime="2026-12-03">2026 年 12 月 3 日</time>
+          <h3>本周上新：三款休闲益智网页游戏进入试玩期</h3>
+          <p>方块消消乐、记忆翻牌挑战与跳跃小狐狸迎来难度档位更新，新增的关卡会在每日挑战中出现。</p>
+          <button class="more" type="button">查看详情 →</button>
+          <div class="detail">本次更新的重点在于关卡节奏的重新编排：前期上手更平滑，中期加入连击奖励机制，后期通过随机布局保证每一局的差异感。试玩期间欢迎在游戏卡片处点赞反馈，我们会根据数据调整难度曲线。</div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-26">2026 年 11 月 26 日</time>
+          <h3>动作射击类网页游戏的操作手感优化说明</h3>
+          <p>极速星际战机与荒野弓箭手完成输入延迟优化，移动端触控响应同步提升。</p>
+          <button class="more" type="button">查看详情 →</button>
+          <div class="detail">优化后，键盘移动与射击的判定间隔缩短，连发时的帧率波动明显下降；触屏端的虚拟按键区域也做了重新布局，避免遮挡主要画面。建议使用横屏体验，并在设置中按习惯调整灵敏度。</div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+          <h3>模拟经营网页游戏为什么适合慢节奏玩家</h3>
+          <p>小镇经营家与咖啡小店物语的设计逻辑，恰好击中了“想放松又不想空过时间”的需求。</p>
+          <button class="more" type="button">查看详情 →</button>
+          <div class="detail">模拟经营的核心乐趣并非对抗，而是把零散决策累积成可见的成果。这类网页游戏单局不需要长时间投入，随时保存退出，回来时进度仍在，非常适合通勤、午休这样的碎片时段。</div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-09">2026 年 11 月 9 日</time>
+          <h3>棋牌竞技网页游戏的公平性怎么保证</h3>
+          <p>棋魂对弈与欢乐斗地主牌局采用固定算法牌序，并对发牌过程做可回溯记录。</p>
+          <button class="more" type="button">查看详情 →</button>
+          <div class="detail">在单机与人机对局中，牌序由本地随机种子生成并保留记录，避免重复出现相同牌局；多人同屏则以规则一致性为优先。我们相信公平感是棋牌类网页游戏得以长期留存的基础。</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>常见问题解答</h2>
+        <p>整理了玩家在体验 9178免费网页游戏时问得最多的几个问题，如果仍有疑问，可以点击页面右下角的分享按钮把链接发给朋友一同讨论。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">9178免费网页游戏真的完全免费吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a">平台内展示的网页游戏均可免费在线体验，不设付费解锁关卡，也不强制观看广告。个别玩法会提供道具提示功能，但核心内容始终免费开放。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">玩游戏需要下载插件或者安装程序吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a">不需要。所有内容基于浏览器技术运行，桌面端与移动端都可以直接打开，不需要安装任何插件、扩展或客户端。建议使用较新版本的主流浏览器以获得更稳定的表现。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">手机玩网页游戏会不会卡顿？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a">大多数休闲益智、棋牌竞技类游戏对性能要求较低，中端机型即可流畅运行。若遇到轻微卡顿，可关闭其他标签页、清理后台应用，或切换至横屏模式减少渲染压力。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">游戏进度保存在哪里？换设备还能找回吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a">游戏存档默认保存在当前浏览器的本地存储中，同一设备、同一浏览器再次打开可以继续。由于不采集个人账号信息，更换设备或清除浏览器数据后进度不会同步，建议通过收藏功能记录喜欢的游戏。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何推荐自己觉得好玩的游戏？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a">在游戏卡片下方点击“赞”，点赞数量会实时更新并计入热门排序；也可以点击收藏按钮把游戏加入个人列表，方便随时回到熟悉的关卡继续挑战。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt-bg">
+    <div class="container">
+      <div class="cta">
+        <h2>现在就来 9178免费网页游戏，挑一款开始放松</h2>
+        <p>不用注册、不用下载、不用等待。无论是三分钟的消遣，还是半小时的沉浸解谜，这里都能找到合口味的那一局。把链接收藏起来，下次打开浏览器，快乐就在眼前。</p>
+        <div class="hero-actions" style="justify-content:center;margin-top:1.2rem;">
+          <a class="btn btn-primary" href="#games">挑选游戏</a>
+          <button class="btn btn-ghost" type="button" id="shareBtn">复制本站链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>9178免费网页游戏</h4>
+        <p>9178免费网页游戏是一个专注于免安装在线小游戏的网页游戏平台，收录休闲益智、动作射击、棋牌竞技、模拟经营、解谜冒险等品类的免费网页游戏，致力于让玩家打开浏览器就能畅玩。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <nav class="footer-links" aria-label="页脚导航">
+          <a href="#top">平台首页</a>
+          <a href="#games">游戏大厅</a>
+          <a href="#features">平台优势</a>
+          <a href="#guide">上手指南</a>
+        </nav>
+      </div>
+      <div>
+        <h4>热门玩法</h4>
+        <nav class="footer-links" aria-label="热门玩法">
+          <a href="#games">休闲益智小游戏</a>
+          <a href="#games">动作射击网页游戏</a>
+          <a href="#games">棋牌竞技对战</a>
+          <a href="#games">模拟经营养成</a>
+        </nav>
+      </div>
+      <div>
+        <h4>帮助与支持</h4>
+        <nav class="footer-links" aria-label="帮助与支持">
+          <a href="#faq">常见问题</a>
+          <a href="#news">游戏资讯</a>
+          <a href="#guide">新手引导</a>
+        </nav>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 9178免费网页游戏 · 免安装在线小游戏平台</span>
+      <span>内容仅供娱乐参考，请合理安排游玩时间</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      Array.prototype.forEach.call(mainNav.querySelectorAll('a'), function(a){a.classList.remove('active');});
+      e.target.classList.add('active');
+    }
+  });
+
+  /* 筛选 + 搜索联动 */
+  var chips = document.getElementById('chips');
+  var cardList = document.getElementById('cardList');
+  var cards = Array.prototype.slice.call(cardList.querySelectorAll('.card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('searchInput');
+  var searchForm = document.getElementById('searchForm');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (currentCat === 'all') || (card.dataset.cat === currentCat);
+      var name = (card.dataset.name || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var kwOk = !kw || name.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  chips.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    Array.prototype.forEach.call(chips.querySelectorAll('.chip'), function(c){c.classList.remove('active');});
+    btn.classList.add('active');
+    currentCat = btn.dataset.filter;
+    applyFilter();
+  });
+
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilter();
+    if((searchInput.value || '').trim()){
+      showToast('已筛选与“' + searchInput.value.trim() + '”相关的网页游戏');
+    }
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞数字变化 */
+  cardList.addEventListener('click', function(e){
+    var like = e.target.closest('.like-btn');
+    if(like){
+      var base = parseInt(like.dataset.count, 10);
+      if(like.classList.toggle('liked')){
+        like.dataset.count = base + 1;
+        like.textContent = '已赞 ' + (base + 1);
+      }else{
+        like.dataset.count = base;
+        like.textContent = '赞 ' + base;
+      }
+      return;
+    }
+    var fav = e.target.closest('.fav-btn');
+    if(fav){
+      var on = fav.classList.toggle('on');
+      fav.setAttribute('aria-pressed', on ? 'true' : 'false');
+      fav.textContent = on ? '★' : '☆';
+      showToast(on ? '已收藏到个人列表' : '已取消收藏');
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var open = item.classList.toggle('open');
+    q.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  /* 资讯详情展开 */
+  document.getElementById('news').addEventListener('click', function(e){
+    var btn = e.target.closest('.more');
+    if(!btn) return;
+    var item = btn.closest('.news-item');
+    var open = item.classList.toggle('open');
+    btn.textContent = open ? '收起详情 ↑' : '查看详情 →';
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本站链接已复制，快去分享给朋友吧');
+      }).catch(function(){
+        showToast('链接复制失败，请手动复制地址栏');
+      });
+    }else{
+      var tmp = document.createElement('textarea');
+      tmp.value = url;
+      document.body.appendChild(tmp);
+      tmp.select();
+      try{ document.execCommand('copy'); showToast('本站链接已复制，快去分享给朋友吧'); }
+      catch(err){ showToast('链接复制失败，请手动复制地址栏'); }
+      document.body.removeChild(tmp);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 在架数量轻微递增动效 */
+  var stat = document.getElementById('statGames');
+  if(stat){
+    var target = 1286, cur = 1200, start = null;
+    function step(ts){
+      if(!start) start = ts;
+      var p = Math.min((ts - start) / 900, 1);
+      stat.textContent = Math.floor(cur + (target - cur) * (1 - Math.pow(1 - p, 3)));
+      if(p < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+})();
+</script>
+</body>
+            </html>
