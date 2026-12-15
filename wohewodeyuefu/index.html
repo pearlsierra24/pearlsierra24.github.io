@@ -1,0 +1,865 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>书连网_我和我的岳父_家庭情感长篇连载</title>
+<meta name="description" content="书连网《我和我的岳父》长篇家庭情感连载，讲述两代男人由隔阂到理解的日常故事，每周两次更新，含章节导读与读者讨论。">
+<meta name="keywords" content="书连网,我和我的岳父,家庭情感,长篇连载,亲情故事,岳父与女婿">
+<meta name="author" content="书连网编辑部">
+<meta name="theme-color" content="#1f3a5f">
+<link rel="canonical" href="https://www.shulianwang.example/wohewodewofu">
+<meta property="og:title" content="书连网_我和我的岳父_家庭情感长篇连载">
+<meta property="og:description" content="书连网《我和我的岳父》：一部关于两代男人如何慢慢学会彼此理解的长期连载。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "书连网",
+      "alternateName": "书连网连载原创站",
+      "url": "https://www.shulianwang.example/",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.shulianwang.example/search?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Book",
+      "name": "我和我的岳父",
+      "bookEdition": "书连网连载版",
+      "inLanguage": "zh-CN",
+      "bookFormat": "https://schema.org/EBook",
+      "author": { "@type": "Person", "name": "陈叙" },
+      "publisher": { "@type": "Organization", "name": "书连网" },
+      "datePublished": "2026-12-03",
+      "description": "一部记录女婿与岳父之间由陌生、别扭到逐步互信的长篇家庭情感连载，全书以日常琐事推进，写尽中年人最难开口的那点体面与心软。",
+      "genre": "家庭情感 / 长篇连载",
+      "numberOfPages": 640
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#1f3a5f;
+  --brand-2:#2c5480;
+  --accent:#c96a3d;
+  --accent-soft:#f3e2d8;
+  --ink:#1a222c;
+  --ink-2:#42505f;
+  --line:#dfe5ec;
+  --bg:#eef3f8;
+  --card:#ffffff;
+  --shadow:0 6px 22px rgba(31,58,95,.10);
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.9rem + .25vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:saturate(1.2) blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:clamp(1.15rem,1rem + .5vw,1.45rem);
+  color:var(--brand);letter-spacing:.02em;text-decoration:none;
+}
+.logo .mark{
+  width:2.1rem;height:2.1rem;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:1rem;
+}
+.logo small{display:block;font-size:.62rem;font-weight:500;color:var(--ink-2);letter-spacing:.16em}
+.nav-toggle{
+  margin-left:auto;border:1px solid var(--line);background:#fff;color:var(--brand);
+  border-radius:10px;padding:.45rem .8rem;font-size:.95rem;cursor:pointer;
+  transition:background .2s,border-color .2s;
+}
+.nav-toggle:hover{background:#f0f5fb;border-color:var(--brand-2)}
+.site-nav{width:100%}
+.site-nav ul{display:flex;flex-wrap:wrap;gap:.2rem;list-style:none;margin:0;padding:0}
+.site-nav a{
+  display:block;padding:.5rem .8rem;border-radius:9px;color:var(--ink-2);
+  font-weight:600;font-size:.94rem;transition:color .2s,background .2s;
+}
+.site-nav a:hover,.site-nav a[aria-current="true"]{background:#e7eef6;color:var(--brand);text-decoration:none}
+.site-nav.is-open{display:block}
+@media (min-width:900px){
+  .nav-toggle{display:none}
+  .site-nav{width:auto;margin-left:auto}
+  .site-nav ul{gap:.1rem}
+}
+
+/* ===== Hero ===== */
+.hero{background:linear-gradient(160deg,#f6f9fc 0%,#e4edf6 55%,#dfe8f2 100%);border-bottom:1px solid var(--line)}
+.hero-inner{
+  display:grid;grid-template-columns:1fr;gap:1.6rem;padding:clamp(1.8rem,4vw,3.4rem) 0 clamp(1.8rem,4vw,3rem);
+  align-items:center;
+}
+@media (min-width:820px){ .hero-inner{grid-template-columns:1.05fr .95fr} }
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;color:var(--accent);
+  background:var(--accent-soft);padding:.28rem .7rem;border-radius:999px;font-weight:700;
+}
+h1{
+  font-size:clamp(1.75rem,1.25rem + 2.3vw,2.9rem);
+  line-height:1.28;margin:.7rem 0 .6rem;color:var(--brand);
+}
+.hero p.lead{color:var(--ink-2);font-size:1.02rem;max-width:46ch;margin:0 0 1.1rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  border:none;border-radius:11px;padding:.7rem 1.25rem;font-size:.95rem;font-weight:700;
+  cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(31,58,95,.22)}
+.btn-primary:hover{background:var(--brand-2);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand);border:1px solid #cfdbe8}
+.btn-ghost:hover{background:#f2f7fc;transform:translateY(-2px);text-decoration:none}
+.hero-figure{position:relative;border-radius:18px;overflow:hidden;box-shadow:var(--shadow)}
+.hero-figure img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:.9rem 1rem;color:#fff;font-size:.85rem;
+  background:linear-gradient(to top,rgba(15,28,44,.82),rgba(15,28,44,0));
+}
+.hero-meta{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem;list-style:none;padding:0}
+.hero-meta li{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.25rem .75rem;font-size:.83rem;color:var(--ink-2);
+}
+
+/* ===== Sections ===== */
+section{padding:clamp(2.2rem,4.5vw,3.6rem) 0}
+.section-head{max-width:70ch;margin-bottom:1.6rem}
+.section-head h2{
+  font-size:clamp(1.35rem,1.1rem + 1vw,1.85rem);margin:0 0 .55rem;color:var(--brand);
+}
+.section-head h2::after{
+  content:"";display:block;width:56px;height:4px;border-radius:4px;
+  background:var(--accent);margin-top:.6rem;
+}
+.section-head p{margin:0;color:var(--ink-2)}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* filters */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.2rem}
+.search-box{display:flex;gap:.5rem;flex:1 1 260px;max-width:420px}
+.search-box input{
+  flex:1;padding:.6rem .85rem;border:1px solid #cfdbe8;border-radius:10px;
+  font-family:inherit;font-size:.94rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(44,84,128,.16)}
+.tag-group{display:flex;flex-wrap:wrap;gap:.45rem}
+.tag-btn{
+  border:1px solid #cfdbe8;background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.36rem .85rem;font-size:.85rem;cursor:pointer;font-family:inherit;transition:.2s;
+}
+.tag-btn:hover{background:#eef4fa;color:var(--brand)}
+.tag-btn[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.filter-hint{font-size:.86rem;color:var(--ink-2);margin:0 0 1rem}
+
+/* cards */
+.grid{display:grid;gap:1.1rem;grid-template-columns:1fr}
+@media (min-width:640px){ .grid{grid-template-columns:repeat(2,1fr)} }
+@media (min-width:1000px){ .grid{grid-template-columns:repeat(3,1fr)} }
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c6d6e7}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card h3{margin:0;font-size:1.05rem;color:var(--brand)}
+.card p{margin:0;color:var(--ink-2);font-size:.92rem}
+.card .meta{font-size:.8rem;color:#7a8795;letter-spacing:.02em;margin-top:auto}
+.card-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.4rem;align-items:center}
+.chip-btn{
+  border:1px solid #cfdbe8;background:#fff;border-radius:999px;padding:.3rem .7rem;
+  font-size:.82rem;cursor:pointer;color:var(--ink-2);font-family:inherit;transition:.2s;
+}
+.chip-btn:hover{background:#eef4fa;color:var(--brand)}
+.chip-btn[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:#8a3f18;font-weight:700}
+.empty{padding:1.6rem;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed #c9d6e4;border-radius:12px;display:none}
+.empty.show{display:block}
+
+/* ===== 人物栏 ===== */
+.people{display:grid;gap:1.1rem;grid-template-columns:1fr}
+@media (min-width:700px){ .people{grid-template-columns:repeat(2,1fr)} }
+.person{
+  display:flex;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem;transition:box-shadow .22s,transform .22s;
+}
+.person:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.person img{width:84px;height:84px;object-fit:cover;border-radius:12px;flex:0 0 84px}
+.person h3{margin:0 0 .3rem;font-size:1rem;color:var(--brand)}
+.person p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* ===== 时间线 ===== */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{
+  content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:#d5e1ee;
+}
+.timeline li{position:relative;padding:0 0 1.4rem 2.1rem}
+.timeline li::before{
+  content:"";position:absolute;left:3px;top:.45rem;width:14px;height:14px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-2);
+}
+.timeline h3{margin:0 0 .25rem;font-size:1rem;color:var(--brand)}
+.timeline .date{font-size:.82rem;color:var(--accent);font-weight:700;letter-spacing:.03em}
+.timeline p{margin:.25rem 0 0;color:var(--ink-2);font-size:.93rem}
+
+/* ===== FAQ ===== */
+.faq{border:1px solid var(--line);border-radius:var(--radius);background:#fff;overflow:hidden}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:last-child{border-bottom:none}
+.faq summary{
+  cursor:pointer;padding:.95rem 1.1rem;font-weight:700;color:var(--brand);list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;transition:background .2s;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:hover{background:#f3f8fc}
+.faq summary::after{content:"＋";color:var(--accent);font-weight:700;font-size:1.05rem}
+.faq details[open] summary::after{content:"－"}
+.faq .answer{padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.94rem;margin:0}
+
+/* ===== 投稿/弹窗 ===== */
+.modal{
+  position:fixed;inset:0;background:rgba(18,30,45,.55);display:none;
+  align-items:center;justify-content:center;padding:1rem;z-index:100;
+}
+.modal.open{display:flex}
+.modal-box{
+  background:#fff;border-radius:16px;max-width:480px;width:100%;padding:1.4rem;
+  box-shadow:0 24px 60px rgba(10,22,38,.35);
+}
+.modal-box h3{margin:0 0 .5rem;color:var(--brand)}
+.modal-box p{color:var(--ink-2);font-size:.93rem;margin:0 0 1rem}
+.modal-box label{display:block;font-size:.88rem;font-weight:700;color:var(--ink-2);margin:.6rem 0 .25rem}
+.modal-box input,.modal-box textarea,.modal-box select{
+  width:100%;padding:.6rem .8rem;border:1px solid #cfdbe8;border-radius:10px;
+  font-family:inherit;font-size:.93rem;color:var(--ink);background:#fff;
+}
+.modal-box .row{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1.1rem}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:var(--brand);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;opacity:0;pointer-events:none;transition:.28s;z-index:120;
+  box-shadow:0 10px 26px rgba(31,58,95,.35);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ===== footer ===== */
+.site-footer{background:#16283e;color:#c7d5e3;padding:clamp(2rem,4vw,3rem) 0 1.4rem;font-size:.92rem}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:1fr}
+@media (min-width:760px){ .footer-grid{grid-template-columns:1.4fr 1fr 1fr} }
+.site-footer h4{color:#fff;margin:0 0 .7rem;font-size:1rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+.site-footer a{color:#a9bfd5}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.16);margin-top:1.6rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#8ea5bb;font-size:.85rem;
+}
+.back-top{
+  position:fixed;right:1rem;bottom:1.4rem;z-index:80;border:none;border-radius:50%;
+  width:46px;height:46px;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(31,58,95,.3);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{transform:translateY(-3px);background:var(--brand-2)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="书连网首页">
+      <span class="mark" aria-hidden="true">书</span>
+      <span>书连网<small>SHULIANWANG</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">目录 ☰</button>
+    <nav class="site-nav" id="siteNav" aria-label="页面导航">
+      <ul>
+        <li><a href="#story">作品简介</a></li>
+        <li><a href="#chapters">章节导读</a></li>
+        <li><a href="#people">人物档案</a></li>
+        <li><a href="#timeline">更新日历</a></li>
+        <li><a href="#notes">创作手记</a></li>
+        <li><a href="#faq">读者问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">书连网 · 长篇家庭情感连载</span>
+        <h1>我和我的岳父</h1>
+        <p class="lead">一个不太会说话的女婿，一个更不太会低头的岳父，在同一个屋檐下用十二年时间，慢慢把两个人之间那道看不见的门，推开了一条缝。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#chapters">开始阅读 · 章节导读</a>
+          <a class="btn btn-ghost" href="#story">先看作品简介</a>
+        </div>
+        <ul class="hero-meta">
+          <li>作者：陈叙</li>
+          <li>状态：连载中</li>
+          <li>已更新：86 章</li>
+          <li>预计完结：2027 年春</li>
+        </ul>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/seed/shulianw-father-01/1000/700" alt="傍晚的两代男人坐在阳台藤椅上喝茶，窗外是城市楼群" loading="eager" width="1000" height="700">
+        <figcaption>书连网《我和我的岳父》卷首 · 阳台上的第七个秋天</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="story">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>作品简介：那顿没吃成的家宴，成了开端</h2>
+        <p>《我和我的岳父》以第一人称讲述，写的不是传奇，而是每个人家里都可能在发生的事。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <img src="https://picsum.photos/seed/shulianw-father-02/800/500" alt="老式饭桌上摆着四菜一汤，两副碗筷相对摆放" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>第一层：隔着一层客气</h3>
+            <p>故事从一次迟到的家宴写起。女婿周慕川第一次登门，袖口沾着工地的灰，岳父沈守则把茶倒好又推开，一桌菜从头到尾没动过。往后很多年，"客气"成了这两个男人之间唯一的相处语。</p>
+            <p class="meta">关键词：初次登门 · 距离感</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://picsum.photos/seed/shulianw-father-03/800/500" alt="楼道里两个男人并排抬着一台旧洗衣机下楼" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>第二层：不说出口的认可</h3>
+            <p>岳父从不当面夸人，也不肯说自己需要帮忙。他做事的方式是"先做给你看"——半夜修好家里的热水器，第二天只说水压本来就不稳。周慕川也是这种人，于是两人默契地各自干活，一同沉默。</p>
+            <p class="meta">关键词：行动高于言语 · 中年人</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://picsum.photos/seed/shulianw-father-04/800/500" alt="医院走廊的长椅上一只保温杯和一件叠好的外套" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>第三层：一场病带来的转向</h3>
+            <p>转折出现在岳父那场不大不小的手术。周慕川第一次替这个老人签下自己的名字，第一次知道药盒要按早中晚摆进三个格子。从那天起，两人之间多出一种谁也不承认的依赖。</p>
+            <p class="meta">关键词：照护 · 家庭责任</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://picsum.photos/seed/shulianw-father-05/800/500" alt="菜市场摊前的两位中年与老年男性在挑青菜" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>第四层：把彼此写进日常</h3>
+            <p>后半部写的都是琐事：一起买菜、为孩子的补习班争执、为一套旧家具该不该扔拌嘴。这些日常在书连网读者群里被反复讨论，因为它们太像自己家的某个周二晚上。</p>
+            <p class="meta">关键词：生活流 · 日常叙事</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://picsum.photos/seed/shulianw-father-06/800/500" alt="老房子的阳台上摆着几盆绿植和一把藤椅" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>第五层：老屋与户口本</h3>
+            <p>老房子拆迁的消息传来，两个人的立场第一次真正对立。岳父不愿意搬，周慕川不愿意劝。这一卷的讨论度最高，书连网评论区里，两代人各说各理，几乎对半分。</p>
+            <p class="meta">关键词：老屋 · 代际观念</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://picsum.photos/seed/shulianw-father-07/800/500" alt="两人在中秋夜里坐在桌前，桌上有月饼和茶壶" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>第六层：把那句话说完</h3>
+            <p>最新一卷的核心只有一句话——岳父终于对周慕川说："这些年，辛苦你了。"这句话憋了十二年。书连网的编辑在终审时建议删掉，作者坚持保留，最终一字未改。</p>
+            <p class="meta">关键词：和解 · 情感落点</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="chapters" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>章节导读：按时间线挑一卷读</h2>
+        <p>全书分为六卷，可按标签筛选，也可直接检索标题。点击搜索框输入关键词，章节卡片会即时过滤。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="chapterSearch" placeholder="搜索章节标题或关键词…" aria-label="搜索章节标题或关键词">
+        </div>
+        <div class="tag-group" role="group" aria-label="标签筛选">
+          <button class="tag-btn" data-tag="all" aria-pressed="true">全部</button>
+          <button class="tag-btn" data-tag="登门" aria-pressed="false">登门</button>
+          <button class="tag-btn" data-tag="日常" aria-pressed="false">日常</button>
+          <button class="tag-btn" data-tag="照护" aria-pressed="false">照护</button>
+          <button class="tag-btn" data-tag="观念" aria-pressed="false">观念</button>
+          <button class="tag-btn" data-tag="和解" aria-pressed="false">和解</button>
+        </div>
+      </div>
+      <p class="filter-hint" id="filterHint">当前共显示 6 个章节单元。</p>
+
+      <div class="grid" id="chapterGrid">
+        <article class="card" data-tags="登门" data-title="第一卷 第一次登门 迟到四十分钟">
+          <img src="https://picsum.photos/seed/chap-01/800/500" alt="敞开的旧式防盗门后是昏黄的客厅灯" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>第一卷 · 第一次登门，迟到四十分钟</h3>
+            <p>周慕川提着一箱牛奶站在楼道里，衣服上还带着工地的味道。沈宁在门后小声提醒他"我爸脾气怪"，他说好。门开之后，两个男人谁也没先开口。</p>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" aria-pressed="false">👍 点赞 <span class="count">318</span></button>
+              <button class="chip-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+            <p class="meta">标签：登门 · 更新于 2026-09-12 · 约 4.2 千字</p>
+          </div>
+        </article>
+
+        <article class="card" data-tags="日常" data-title="第二卷 水压本来就不稳">
+          <img src="https://picsum.photos/seed/chap-02/800/500" alt="浴室墙面上拆开的旧热水器与工具" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>第二卷 · 水压本来就不稳</h3>
+            <p>岳父半夜修好了热水器，把工具收得整整齐齐，第二天只说了一句"水压本来就不稳"。这一句在书连网被读者称为"全书第一句人话"。</p>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" aria-pressed="false">👍 点赞 <span class="count">452</span></button>
+              <button class="chip-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+            <p class="meta">标签：日常 · 更新于 2026-09-26 · 约 5.1 千字</p>
+          </div>
+        </article>
+
+        <article class="card" data-tags="照护" data-title="第四卷 三次签名">
+          <img src="https://picsum.photos/seed/chap-03/800/500" alt="医院护士站前的登记本与签字笔" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>第四卷 · 三次签名</h3>
+            <p>手术同意书、住院押金单、出院小结。周慕川第一次替这个老人签字，手比岳父本人还抖。护士问他是什么身份，他愣了两秒，说"我是他女婿"。</p>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" aria-pressed="false">👍 点赞 <span class="count">611</span></button>
+              <button class="chip-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+            <p class="meta">标签：照护 · 更新于 2026-10-19 · 约 6.0 千字</p>
+          </div>
+        </article>
+
+        <article class="card" data-tags="观念" data-title="第五卷 老屋不搬">
+          <img src="https://picsum.photos/seed/chap-04/800/500" alt="贴了拆字的旧楼外墙与窗台上的花盆" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>第五卷 · 老屋不搬</h3>
+            <p>拆迁公告贴在单元门口，岳父把那张纸撕了。周慕川第一次跟他吵起来，吵到一半两个人都停了——他们其实在说的是同一件事，只是用词不同。</p>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" aria-pressed="false">👍 点赞 <span class="count">789</span></button>
+              <button class="chip-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+            <p class="meta">标签：观念 · 更新于 2026-11-07 · 约 6.4 千字</p>
+          </div>
+        </article>
+
+        <article class="card" data-tags="日常 和解" data-title="第六卷 菜市场的那场雨">
+          <img src="https://picsum.photos/seed/chap-05/800/500" alt="雨天菜市场门口两人共撑一把伞的背影" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>第六卷 · 菜市场的那场雨</h3>
+            <p>一场突如其来的雨把两人困在菜市场门口。岳父撑着伞往周慕川那边偏，自己半边肩膀湿透，还嘴硬说"我这边没什么雨"。</p>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" aria-pressed="false">👍 点赞 <span class="count">534</span></button>
+              <button class="chip-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+            <p class="meta">标签：日常 / 和解 · 更新于 2026-11-21 · 约 5.3 千字</p>
+          </div>
+        </article>
+
+        <article class="card" data-tags="和解" data-title="第八十六卷 辛苦你了">
+          <img src="https://picsum.photos/seed/chap-06/800/500" alt="夜色中的阳台，两个人各坐一角，茶几上有两杯茶" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>第八十六卷 · 辛苦你了</h3>
+            <p>最新更新。全书憋了十二年的一句话终于在阳台说完。书连网编辑部在章末附了一段创作说明，解释为什么这句朴素的话没有被删掉。</p>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" aria-pressed="false">👍 点赞 <span class="count">912</span></button>
+              <button class="chip-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+            <p class="meta">标签：和解 · 更新于 2026-12-01 · 约 3.8 千字</p>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyState">没有匹配到章节，换一个关键词试试，比如"雨""签名""水压"。</p>
+    </div>
+  </section>
+
+  <section id="people">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>人物档案：四个不算完美的人</h2>
+        <p>《我和我的岳父》里没有反派，只有四个各自带着旧习惯生活的人。</p>
+      </div>
+      <div class="people">
+        <article class="person">
+          <img src="https://picsum.photos/seed/person-zhou/220/220" alt="中年男性周慕川的侧面肖像，穿灰色工装外套" loading="lazy" width="220" height="220">
+          <div>
+            <h3>周慕川 · 女婿</h3>
+            <p>四十一岁，做暖通工程。手上有茧，嘴上没词。他最怕的不是岳父发火，而是岳父一声不响地看着他。全书的第一人称叙述者。</p>
+          </div>
+        </article>
+        <article class="person">
+          <img src="https://picsum.photos/seed/person-shen/220/220" alt="老年男性沈守则的正面肖像，穿深色针织衫" loading="lazy" width="220" height="220">
+          <div>
+            <h3>沈守则 · 岳父</h3>
+            <p>六十八岁，退休钳工，一辈子在厂里当班组长。他说过最难听那句话被他记了十二年，也曾为了这句话半夜起床去买早点。</p>
+          </div>
+        </article>
+        <article class="person">
+          <img src="https://picsum.photos/seed/person-ning/220/220" alt="中年女性沈宁在窗前微笑的肖像" loading="lazy" width="220" height="220">
+          <div>
+            <h3>沈宁 · 女儿与妻子</h3>
+            <p>她是这本书里最清醒的人。两个男人吵架时她不劝，只在第二天分别给他们做不同口味的早餐。她说过一句：你们俩是一路人。</p>
+          </div>
+        </article>
+        <article class="person">
+          <img src="https://picsum.photos/seed/person-xiaozhou/220/220" alt="少年坐在书桌前写作业，台灯亮着" loading="lazy" width="220" height="220">
+          <div>
+            <h3>周小满 · 儿子</h3>
+            <p>十四岁，外公口中的"小满"。整部书里他最常做的事，是把两个大人的话翻译成对方能听懂的样子。他管这叫"说明书"。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>更新日历与创作手记</h2>
+        <p>书连网每周二、周五更新，遇节假日顺延。以下为近期安排与作者手记摘录。</p>
+      </div>
+      <div class="grid" style="grid-template-columns:1fr">
+        <ol class="timeline">
+          <li>
+            <span class="date">2026-12-04（周五）</span>
+            <h3>第八十七章 · 三个格子的药盒</h3>
+            <p>周慕川把药盒按早中晚分成三格，岳父嫌麻烦，第三天却自己按时吃了。这一章写的是"接受帮助"这件事，在男性身上有多难。</p>
+          </li>
+          <li>
+            <span class="date">2026-12-08（周二）</span>
+            <h3>第八十八章 · 一双不合脚的鞋</h3>
+            <p>沈宁给父亲买了新鞋，老人嘴上说浪费，第二天拎着旧鞋去了修鞋摊。作者在此处埋了全书最后一条暗线。</p>
+          </li>
+          <li>
+            <span class="date">2026-12-11（周五）</span>
+            <h3>第八十九章 · 厂门口的旧同事</h3>
+            <p>岳父遇上老班组的同事，第一次在外人面前称周慕川为"我们家那口子"。周小满当天把这句话记在了作文里。</p>
+          </li>
+          <li>
+            <span class="date">2026-12-15（周二）</span>
+            <h3>第九十章 · 一张照片的位置</h3>
+            <p>全家福拍完之后，岳父特意把周慕川位置上的相纸擦了两遍。这是全书里他做过最温柔的动作，也不需要任何台词。</p>
+          </li>
+        </ol>
+      </div>
+      <div class="section-head" style="margin-top:2.4rem">
+        <h2>作者手记：为什么写"我和我的岳父"</h2>
+        <p>作者陈叙，1979 年生，江苏人，做过十年设备维修，2021 年开始在书连网连载。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <img src="https://picsum.photos/seed/note-01/800/500" alt="写满手写字迹的笔记本摊在旧木桌上" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>关于"不开口"</h3>
+            <p>陈叙说自己最初不想写这个故事，因为"太近了"。他父亲和岳父都是同一类人：宁可自己去修，也不肯开口求人。写完前三十章他才发现，这些沉默不是冷漠，是一种笨拙的表达。</p>
+            <p class="meta">手记 · 2026-10</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://picsum.photos/seed/note-02/800/500" alt="工厂车间的老式工具柜与零件盒" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>关于"体面"</h3>
+            <p>全书反复出现的词是"体面"。岳父不肯搬老屋，是怕被看作要靠人；女婿不肯提困难，是怕被看作没用。陈叙认为，代际冲突里最硬的那一块，往往不是钱，是体面。</p>
+            <p class="meta">手记 · 2026-11</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://picsum.photos/seed/note-03/800/500" alt="黄昏时分的城市居民楼灯光" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>关于"完本时间"</h3>
+            <p>陈叙计划在 2027 年春天完结，全书共一百零二章。他在书连网页面上挂了一句题记："这本书写给所有不会说'我需要你'的人，以及帮他们翻译的那个人。"</p>
+            <p class="meta">手记 · 2026-12</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>读者问答</h2>
+        <p>来自书连网评论区与读者来信的常见问题，点击展开查看回答。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>《我和我的岳父》是真实经历改编的吗？</summary>
+          <p class="answer">作者陈叙称作品取材于身边多个家庭的生活细节，人物与情节经过文学加工。书连网在连载页明确标注为虚构长篇连载，请读者勿对号入座。</p>
+        </details>
+        <details>
+          <summary>在书连网追更需要付费吗？</summary>
+          <p class="answer">前六十章免费开放阅读，第六十一章起进入会员连载区。新读者可以先从第一卷读起，每周二、周五固定更新，节假日顺延会提前在站内公告。</p>
+        </details>
+        <details>
+          <summary>没看过前面，可以直接读最新章吗？</summary>
+          <p class="answer">可以，但不太建议。本书按时间线推进，情感落点依赖前文积累。若只想了解主线，可先读第三卷与第五卷，这两卷分别是"照护"与"观念"两条线的转折点。</p>
+        </details>
+        <details>
+          <summary>为什么章节标题看起来都很朴素？</summary>
+          <p class="answer">这是作者和书连网编辑共同商定的处理方式：全书章节名只写具体物件或一句话，不用修辞。目的是让内容自己说话，也方便读者回忆"那一章"。 </p>
+        </details>
+        <details>
+          <summary>书中的家庭观会不会太老派？</summary>
+          <p class="answer">作品刻意保留了两代人的分歧而不做裁判。书连网读者讨论区里，支持老屋不搬的与主张搬走的人数接近，作者认为"两种理由都成立"正是这本书的意义。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>书连网 · 我和我的岳父</h4>
+        <p>书连网是一个以家庭情感、生活流长篇连载为主的原创文学平台。《我和我的岳父》自 2026 年 9 月起连载，持续更新中，欢迎收藏追更。</p>
+        <p style="margin-top:.8rem">
+          <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+          <button class="btn btn-primary" id="submitOpen" type="button" style="margin-top:.6rem">投稿入口</button>
+        </p>
+      </div>
+      <div>
+        <h4>站内栏目</h4>
+        <ul>
+          <li><a href="#story">作品简介</a></li>
+          <li><a href="#chapters">章节导读</a></li>
+          <li><a href="#people">人物档案</a></li>
+          <li><a href="#timeline">更新日历</a></li>
+          <li><a href="#faq">读者问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>读者服务</h4>
+        <ul>
+          <li><a href="#chapters">追更与收藏</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#timeline">作者手记</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+        <p style="margin-top:.8rem;font-size:.85rem;color:#8ea5bb">最近更新：2026-12-03</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 书连网 版权所有 · 长篇家庭情感连载《我和我的岳父》</span>
+      <span>本站内容为虚构文学创作，仅供阅读交流</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal-box">
+    <h3 id="submitTitle">投稿入口</h3>
+    <p>欢迎向书连网提交家庭情感类长篇连载计划，编辑会在五个工作日内回复。</p>
+    <label for="subName">笔名</label>
+    <input id="subName" type="text" placeholder="例如：陈叙">
+    <label for="subTitle">作品名</label>
+    <input id="subTitle" type="text" placeholder="例如：我和我的岳父">
+    <label for="subType">题材</label>
+    <select id="subType">
+      <option>家庭情感</option>
+      <option>生活流日常</option>
+      <option>亲情长篇</option>
+    </select>
+    <label for="subNote">一句话简介</label>
+    <textarea id="subNote" rows="3" placeholder="用一句话说清你的故事讲的是什么"></textarea>
+    <div class="row">
+      <button class="btn btn-ghost" type="button" id="submitCancel">取消</button>
+      <button class="btn btn-primary" type="button" id="submitSend">提交</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('is-open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭 ✕' : '目录 ☰';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth < 900){
+      siteNav.classList.remove('is-open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '目录 ☰';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 章节筛选：搜索 + 标签 */
+  var grid = document.getElementById('chapterGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var searchInput = document.getElementById('chapterSearch');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var hint = document.getElementById('filterHint');
+  var empty = document.getElementById('emptyState');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.dataset.tags || '').split(/\s+/);
+      var title = (card.dataset.title || '') + ' ' + card.textContent;
+      var tagOk = (activeTag === 'all') || tags.indexOf(activeTag) !== -1;
+      var kwOk = kw === '' || title.toLowerCase().indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    hint.textContent = '当前共显示 ' + visible + ' 个章节单元。';
+    empty.classList.toggle('show', visible === 0);
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      activeTag = btn.dataset.tag;
+      tagBtns.forEach(function(b){ b.setAttribute('aria-pressed', b === btn ? 'true':'false'); });
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var countEl = likeBtn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10);
+      var pressed = likeBtn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        countEl.textContent = n - 1;
+        likeBtn.setAttribute('aria-pressed','false');
+        likeBtn.style.background = 'transparent';
+        likeBtn.style.color = '';
+      }else{
+        countEl.textContent = n + 1;
+        likeBtn.setAttribute('aria-pressed','true');
+        likeBtn.style.background = '#e8eef6';
+      }
+      return;
+    }
+    var favBtn = e.target.closest('.fav-btn');
+    if(favBtn){
+      var on = favBtn.getAttribute('aria-pressed') === 'true';
+      favBtn.setAttribute('aria-pressed', on ? 'false':'true');
+      favBtn.textContent = on ? '☆ 收藏' : '★ 已收藏';
+      showToast(on ? '已取消收藏' : '已加入书连网收藏书架');
+      return;
+    }
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制，去分享《我和我的岳父》吧'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done, function(){ fallback(); });
+    }else{ fallback(); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 投稿弹窗 */
+  var modal = document.getElementById('submitModal');
+  function openModal(){ modal.classList.add('open'); document.getElementById('subName').focus(); }
+  function closeModal(){ modal.classList.remove('open'); }
+  document.getElementById('submitOpen').addEventListener('click', openModal);
+  document.getElementById('submitCancel').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+  document.getElementById('submitSend').addEventListener('click', function(){
+    var name = document.getElementById('subName').value.trim();
+    var title = document.getElementById('subTitle').value.trim();
+    if(!name || !title){
+      showToast('请填写笔名与作品名');
+      return;
+    }
+    closeModal();
+    showToast('投稿已提交，书连网编辑将在五个工作日内联系你');
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+  /* 导航高亮 */
+  var links = Array.prototype.slice.call(siteNav.querySelectorAll('a'));
+  var sections = links.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          links.forEach(function(a){
+            a.setAttribute('aria-current', a.getAttribute('href') === '#' + entry.target.id ? 'true' : 'false');
+          });
+        }
+      });
+    }, { rootMargin:'-45% 0px -50% 0px' });
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
